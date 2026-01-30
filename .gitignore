@@ -31,3 +31,47 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Arquivos do Sistema Operacional ###
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+### Logs ###
+*.log
+logs/
+*.gz
+
+### Arquivos Temporários ###
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+~$*
+
+### Configurações Locais (Senhas) ###
+application-local.properties
+application-dev.properties
+application-prod.properties
+
+### Banco de Dados Local ###
+*.db
+*.sqlite
+*.sqlite3
+
+### Arquivos Compilados ###
+*.class
+*.jar
+*.war
+*.ear
+
+### Backup Files ###
+*.bak
+*.backup
+*~.nib
